@@ -27,7 +27,7 @@ function CreateCustomer() {
 
     try {
       const response = await fetch(
-        "http://localhost:8081/customer/createaccount",
+        "https://book-my-show-clone-backend-customer.onrender.com/customer/createaccount",
         {
           method: "POST",
           headers: {
